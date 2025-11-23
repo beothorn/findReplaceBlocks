@@ -1,0 +1,13 @@
+{
+  "itemGroup.findreplaceblocks": "Example Mod Tab",
+  "block.findreplaceblocks.example_block": "Example Block",
+  "item.findreplaceblocks.example_item": "Example Item",
+
+  "findreplaceblocks.configuration.title": "Find Replace Blocks Configs",
+  "findreplaceblocks.configuration.section.findreplaceblocks.common.toml": "Find Replace Blocks Configs",
+  "findreplaceblocks.configuration.section.findreplaceblocks.common.toml.title": "Find Replace Blocks Configs",
+  "findreplaceblocks.configuration.items": "Item List",
+  "findreplaceblocks.configuration.logDirtBlock": "Log Dirt Block",
+  "findreplaceblocks.configuration.magicNumberIntroduction": "Magic Number Text",
+  "findreplaceblocks.configuration.magicNumber": "Magic Number"
+}
